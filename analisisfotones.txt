@@ -1,0 +1,9 @@
+10000 de golpe                 
+Humedad  || Fotones || Energía (MeV) 
+  20%    ||  21812  ||  0.0137675 MeV
+  15%    || 34159331 || 669.679 MeV
+  10%    || 32622625 || 639.534 MeV
+   5%    || 29083345 || 569.965 MeV
+
+
+\\Orientar cornea un poco al sector forestal
